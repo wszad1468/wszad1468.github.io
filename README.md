@@ -2,7 +2,7 @@
 
 ## Welcome to my GitHub page! 
 
-My name is Wiktoria Szadkowska. 
+My name is __Wiktoria Szadkowska__. 
 
 I come from Poland. I was born in Warsaw, the capital of my country, where I also live. 
 
