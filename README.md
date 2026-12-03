@@ -14,7 +14,7 @@ My favourite artists are [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ
 
 And this is one of my cats. Her name is Teresa 😊
 
-<img src="./img/IMG_1332.jpeg" alt="my cat Teresa" width="100">
+<img src="./img/IMG_1332.jpeg" alt="my cat Teresa" width="180">
 
 
 
