@@ -12,6 +12,9 @@ My degree in Poland is Media Logistics and Administration at the [Faculty of Jou
 
 My favourite artists are [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG?si=mlR_LoQvSZm6jiBWLw672A), [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM?si=LFerrJagQbq4SJC_2LmHlQ) and [Tyler the Creator](https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF?si=0vt6jE-HR06ip7Q305hu4g). 
 
+And this is one of my cats. Her name is Teresa 😊
+![my cat Teresa](./img/IMG_1332.jpeg) 
+
 
 
 
